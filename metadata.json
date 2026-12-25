@@ -1,0 +1,6 @@
+{
+  "name": "Hinglish AI",
+  "description": "English–Hinglish Meaning Assistant for simple English, Hindi, and Hinglish explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
