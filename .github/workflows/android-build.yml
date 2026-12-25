@@ -30,8 +30,8 @@ jobs:
         with:
           packages: platform-tools
 
-      - name: Install Android SDK 37
-        run: sdkmanager "platforms;android-37"
+      - name: Install Android SDK 37.0
+        run: sdkmanager "platforms;android-37.0"
 
       - name: Setup Gradle 9.3.1
         uses: gradle/actions/setup-gradle@v4
